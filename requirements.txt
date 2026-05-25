@@ -1,0 +1,22 @@
+# Core LangChain stack
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langgraph>=0.1.0
+
+# LLM providers
+openai>=1.0.0
+
+# Search backends
+duckduckgo-search>=6.0.0
+tavily-python>=0.3.0          # optional — only needed if SEARCH_BACKEND=tavily
+
+# Config & validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Dev / testing
+pytest>=8.0.0
+pytest-mock>=3.14.0
